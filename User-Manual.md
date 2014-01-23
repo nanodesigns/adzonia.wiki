@@ -1,5 +1,5 @@
-# User Manual
-**WP Adzonia** v. 0.1
+# WP Adzonia
+version 0.1
 by [nanodesigns](http://nanodesignsbd.com)
 ***
 
