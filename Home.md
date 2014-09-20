@@ -1,1 +1,1 @@
-Welcome to the WP AdZonia wiki! You can update the wiki with relative information to WP AdZonia to assist others. For a ready-made User Manual [WP AdZonia - User Manual](https://github.com/nanodesigns/wp-adzonia/wiki/User-Manual) here.
+Welcome to the WP AdZonia wiki! You can update the wiki with relative information to WP AdZonia to assist others. Check our ready-made [User Manual](https://github.com/nanodesigns/wp-adzonia/wiki/User-Manual) - you can enrich that too. :)
