@@ -15,5 +15,39 @@ To link the ad into anywhere just put a Target URL and the image ad would become
 To specify an end date until when the advertisement would be displayed, just Choose a date and time in the End Date field using the Date-Time Picker. If the Date-Time Picker isn't working, just follow the format `YYYY/MM/DD 24:00` and write down your end date manually (i.e: `2038/11/28 23:59`).<br>
 Optionally add a Title to the advertisement so that you can track the ad with its name, and can add an Excerpt to the ad so that you can have more details from the list view even without opening the ad in edit mode.
 
-### Active/ Inactive Ad
+### Active/ Inactive Ad (Ad Status)
 Any advertisement that is "Published" is an Active ad, and an advertisement can be Inactive by saving the ad as a "Draft".
+
+### List of Advertisements
+![List of Advertisements](https://github.com/nanodesigns/wp-adzonia/blob/master/assets/screenshot-1.png)
+All the advertisements added to AdZonia are available under the "AdZonia" menu link in the admin panel. The following fields are there:
+<table>
+<tbody>
+<tr>
+<th>Title</th>
+<td>If you have given any title to the advertisement.</td>
+</tr>
+<tr>
+<th>ID</th>
+<td>An Unique ID for the advertisement, useful to showing the advertisement.</td>
+</tr>
+<tr>
+<th>Preview</th>
+<td>A preview will be available if it's an image ad.</td>
+</tr>
+<tr>
+<th>Date</th>
+<td>The date when the advertisement was published. The advertisement status will also be visible there.</td>
+</tr>
+<tr>
+<th>Until</th>
+<td>If you set the last date and time to the ad, then the date and time will be displayed here.</td>
+</tr>
+<tr>
+<th>Shortcode</th>
+<td>A ready-made shortcode for your ease to call the advertisement easily.</td>
+</tr>
+</tbody>
+</table>
+
+If you want to see your custom saved "Excerpt" for the ad, just use the view-switcher on the right side of the screen.
