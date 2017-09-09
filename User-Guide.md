@@ -1,11 +1,10 @@
 > THE GUIDE IS UNDER DEVELOPMENT
 
-# AdZonia `v2.0.0`
+# AdZonia<sup>`v2.0.0`</sup>
 
----
 > **Table of Contents**
-> 1. Installation
-> 2. Add New Advertisement
+> 1. [Installation](#1-installation)
+> 2. [Add New Advertisement](#2-add-new-advertisement)
 
 ## 1. Installation
 * [<kbd>DOWNLOAD</kbd>](https://github.com/nanodesigns/adzonia/releases/) the latest version of AdZonia.
@@ -14,8 +13,14 @@
 * Just Activate the plugin, and start using it.
 
 ## 2. Add New Advertisement
+From Left panel, get to "AdZonia" - you will see the AdZonia list page. Now click on the <kbd>Add New AdZonia</kbd> to add new advertisment.
+![adzonia-list-page](https://user-images.githubusercontent.com/4551598/30237716-a8e9004a-9559-11e7-9f38-1291f29ca032.jpg)
+
+### 2.1 Adding Image Advertisement
+![edit-adzonia-image-ad](https://user-images.githubusercontent.com/4551598/30237727-dc2d8408-9559-11e7-990a-05e6bc451f97.jpg)
 
 
+<strike>
 ## Adding New Advertisement
 ![adding new advertisement - WP AdZonia](https://github.com/nanodesigns/wp-adzonia/blob/master/assets/screenshot-2.png)
 Add new advertisement from the "New AdZonia" sub menu under AdZonia menu. Follow the instructions below for appropriate fields:
@@ -24,13 +29,16 @@ To link the ad into anywhere just put a Target URL and the image ad would become
 * **Code Ad:** To add a Code Ad (that can be Adsense or any other Pay Per Click advertisement), just write down your own code and/or copy & paste the advertisement code.<br>
 To specify an end date until when the advertisement would be displayed, just Choose a date and time in the End Date field using the Date-Time Picker. If the Date-Time Picker isn't working, just follow the format `YYYY/MM/DD 24:00` and write down your end date manually (i.e: `2038/11/28 23:59`).<br>
 Optionally add a Title to the advertisement so that you can track the ad with its name, and can add an Excerpt to the ad so that you can have more details from the list view even without opening the ad in edit mode.
-
+</strike>
+<strike>
 ### Active/ Inactive Ad (Ad Status)
 Any advertisement that is "Published" is an Active ad, and an advertisement can be Inactive by saving the ad as a "Draft".
-
+</strike>
+<strike>
 ### List of Advertisements
 ![List of Advertisements](https://github.com/nanodesigns/wp-adzonia/blob/master/assets/screenshot-1.png)
 All the advertisements added to AdZonia are available under the "AdZonia" menu link in the admin panel. The following fields are there:
+</strike>
 <table>
 <tbody>
 <tr>
@@ -60,4 +68,6 @@ All the advertisements added to AdZonia are available under the "AdZonia" menu l
 </tbody>
 </table>
 
+<strike>
 If you want to see your custom saved "Excerpt" for the ad, just use the view-switcher on the right side of the screen.
+</strike>
