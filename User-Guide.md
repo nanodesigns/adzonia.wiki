@@ -17,8 +17,27 @@ From Left panel, get to "AdZonia" - you will see the AdZonia list page. Now clic
 ![adzonia-list-page](https://user-images.githubusercontent.com/4551598/30237716-a8e9004a-9559-11e7-9f38-1291f29ca032.jpg)
 
 ### 2.1 Adding Image Advertisement
+The following image is self-explanatory:
 ![edit-adzonia-image-ad](https://user-images.githubusercontent.com/4551598/30237727-dc2d8408-9559-11e7-990a-05e6bc451f97.jpg)
 
+* **Ad Type Image:** Choose the Ad Type "Image Ad".
+* **Image:** Upload an image - it's _mandatory_.
+* **Link URL:** If you want to link the image to somewhere, put the URL to the following field.
+* **End Date:** If you want to specify an End Date, mention the date on the following field.
+* **Predefined Place:** Choose any predefined place if you want. But don't forget, it's a beta feature.
+* **Publish:** When you are done, _Publish_ it.
+
+### 2.2 Adding Code Advertisement
+The following image is self-explanatory:
+![edit-adzonia-code-ad](https://user-images.githubusercontent.com/4551598/30237734-f1068a96-9559-11e7-869b-4f61a72edd11.jpg)
+
+* **Ad Type Code:** Choose the Ad Type "Code Ad".
+* **Code:** Write down the code, or paste it into the textarea. Make sure it's safe for your site. You can place Google AdSense or any other Ad vendor's code into the area - it's _mandatory_.
+* **End Date:** If you want to specify an End Date, mention the date on the following field.
+* **Predefined Place:** Choose any predefined place if you want. But don't forget, it's a beta feature.
+* **Publish:** When you are done, _Publish_ it.
+
+## Help
 
 <strike>
 ## Adding New Advertisement
