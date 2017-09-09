@@ -1,10 +1,20 @@
-# WP AdZonia
-version 1.2 by [nanodesigns](http://nanodesignsbd.com)
-***
+> THE GUIDE IS UNDER DEVELOPMENT
 
-## Installation
-### Using GitHub (Offline)
-[Download](https://github.com/nanodesigns/ad-zonia/archive/master.zip) the latest version of the plugin. Open your WordPress project. Open the plugins folder under `/wp-content/plugins/` then _extract_ the .zip file there. Now enter to the WordPress admin panel from the browser and go the plugin page under `http://example.com/wp-admin/plugins.php` &mdash; you will find the plugin is listed there. Just Activate the plugin, and start using it.
+# AdZonia `v2.0.0`
+
+---
+> **Table of Contents**
+> 1. Installation
+> 2. Add New Advertisement
+
+## 1. Installation
+* [<kbd>DOWNLOAD</kbd>](https://github.com/nanodesigns/adzonia/releases/) the latest version of AdZonia.
+* Open the plugins folder under `/wp-content/plugins/` then _extract_ the `.zip` file there.
+* Now browse the Plugins from admin panel, for example: `http://example.com/wp-admin/plugins.php` &mdash; you will find the plugin is listed there.
+* Just Activate the plugin, and start using it.
+
+## 2. Add New Advertisement
+
 
 ## Adding New Advertisement
 ![adding new advertisement - WP AdZonia](https://github.com/nanodesigns/wp-adzonia/blob/master/assets/screenshot-2.png)
