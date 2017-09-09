@@ -1,5 +1,8 @@
 The Change log how the plugin is modified time-to-time.
 
+# 2.0.1 - 09 Sep 2017
+* Quick Fixed: Shortcode output using Output buffering
+
 # 2.0.0 - 09 Sep 2017
 * **WARNING:** NO BACKWARD COMPATIBILITY
 * Re-branded from 'WP AdZonia' to **AdZonia**
