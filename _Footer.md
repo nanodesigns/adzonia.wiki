@@ -1,2 +1,2 @@
-***
-developed by [Mayeenul Islam](http://nanodesignsbd.com/mayeenulislam) from [nanodesigns](http://nanodesignsbd.com)
+---
+[NanoSupport](https://wordpress.org/plugins/nanosupport) &mdash; WordPress Support Ticketing Plugin made by [**nano**designs](http://nanodesignsbd.com)
