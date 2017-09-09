@@ -4,7 +4,10 @@
 
 > **Table of Contents**
 > 1. [Installation](#1-installation)
-> 2. [Add New Advertisement](#2-add-new-advertisement)
+> 2. [Add New Advertisement](#2-add-new-advertisement)<br>
+> 2.1 [Adding Image Advertisement](#21-adding-image-advertisement)<br>
+> 2.2 [Adding Code Advertisement](#22-adding-code-advertisement)<br>
+> 3. [How to Display ad and Get Help](#3-how-to-display-ad-and-get-help)
 
 ## 1. Installation
 * [<kbd>DOWNLOAD</kbd>](https://github.com/nanodesigns/adzonia/releases/) the latest version of AdZonia.
@@ -37,7 +40,7 @@ The following image is self-explanatory:
 * **Location:** Choose any predefined place if you want. But don't forget, it's a beta feature. It's optional.
 * **Publish:** When you are done, _Publish_ it.
 
-## How to Display ad and Get Help
+## 3. How to Display ad and Get Help
 New version of AdZonia added in-page Help tab. In AdZonia list, add and edit page, you will get the On-Screen help tab describing how to use AdZonia.
 ![help-tab](https://user-images.githubusercontent.com/4551598/30237758-5e92a96e-955a-11e7-9daf-37a8b9c746ef.png)
 
