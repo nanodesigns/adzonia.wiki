@@ -1,2 +1,1 @@
----
-[NanoSupport](https://wordpress.org/plugins/nanosupport) &mdash; WordPress Support Ticketing Plugin made by [**nano**designs](http://nanodesignsbd.com)
+[AdZonia](http://nanodesignsbd.com/freeproducts/adzonia/) &mdash; WordPress Advertisement Management Plugin made by [**nano**designs](http://nanodesignsbd.com)
