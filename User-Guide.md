@@ -22,9 +22,9 @@ The following image is self-explanatory:
 
 * **Ad Type Image:** Choose the Ad Type "Image Ad".
 * **Image:** Upload an image - it's _mandatory_.
-* **Link URL:** If you want to link the image to somewhere, put the URL to the following field.
-* **End Date:** If you want to specify an End Date, mention the date on the following field.
-* **Predefined Place:** Choose any predefined place if you want. But don't forget, it's a beta feature.
+* **Link URL:** If you want to link the image to somewhere, put the URL to the following field. It's optional.
+* **End Date:** If you want to specify an End Date, mention the date on the following field. It's optional.
+* **Location:** Choose any predefined place if you want. But don't forget, it's a beta feature. It's optional.
 * **Publish:** When you are done, _Publish_ it.
 
 ### 2.2 Adding Code Advertisement
@@ -33,11 +33,20 @@ The following image is self-explanatory:
 
 * **Ad Type Code:** Choose the Ad Type "Code Ad".
 * **Code:** Write down the code, or paste it into the textarea. Make sure it's safe for your site. You can place Google AdSense or any other Ad vendor's code into the area - it's _mandatory_.
-* **End Date:** If you want to specify an End Date, mention the date on the following field.
-* **Predefined Place:** Choose any predefined place if you want. But don't forget, it's a beta feature.
+* **End Date:** If you want to specify an End Date, mention the date on the following field. It's optional.
+* **Location:** Choose any predefined place if you want. But don't forget, it's a beta feature. It's optional.
 * **Publish:** When you are done, _Publish_ it.
 
-## Help
+## How to Display ad and Get Help
+New version of AdZonia added in-page Help tab. In AdZonia list, add and edit page, you will get the On-Screen help tab describing how to use AdZonia.
+![help-tab](https://user-images.githubusercontent.com/4551598/30237758-5e92a96e-955a-11e7-9daf-37a8b9c746ef.png)
+
+There are 4 alternative ways displaying AdZonia ads:
+
+* **Shortcode** — The simplest is using a shortcode. The shortcode is that simple, just put `[adzonia id="#"]` into the body of any post or page or shortcode enabled widget. Just replace the _hash_ (`#`) with the ad ID.
+* **Widget** — Using the AdZonia widget into any widget enabled area or sidebar. Just drag and drop the "AdZonia" widget into the sidebar, and choose the active (published) ad from the list.
+* **PHP Code** — If you are a developer and want to use the PHP code into your template (theme) directly, just use this: `<?php if( function_exists('show_adzonia') ) show_adzonia(#); ?>`. Just replace the hash (`#`) with the ad ID.
+* **Predefined Areas** — a new _beta feature_ is added to show advertisement in predefined areas, directly from the admin panel without any code. Just you have to set the location where you want to show the ad. (it’s an additional feature will work beside all the 3 mentioned above)
 
 <strike>
 ## Adding New Advertisement
