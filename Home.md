@@ -1,4 +1,6 @@
-# Welcome
+Welcome to the AdZonia Wiki.
+
+## Public Hub
 * [Changelog](https://github.com/nanodesigns/adzonia/wiki/Changelog)
 
 ## Users Hub
